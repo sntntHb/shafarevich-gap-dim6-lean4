@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234976-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4976)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This directory contains a standalone, first-principles Lean 4 (`v4.36.0`, `Init`-only) formalization and an independent exact-rational Python verification script resolving **14 of the 16 cases** of **Problem XVI (Shafarevich's gap)** from J. Jelisiejew, *Open problems in deformations of Artinian algebras, Hilbert schemes and around* (`arXiv:2307.08777v2`), in embedding dimension $n = 6$, and establishing sharp non-smoothability and non-generic-reducedness obstructions for the two remaining boundary cases.
