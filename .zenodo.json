@@ -1,0 +1,28 @@
+{
+  "title": "Shafarevich's Gap in Embedding Dimension Six (Problem XVI of arXiv:2307.08777v2)",
+  "description": "This directory contains a standalone, first-principles Lean 4 (v4.36.0, Init-only) formalization and an independent exact-rational Python verification script resolving 14 of the 16 cases of Problem XVI (Shafarevich's gap) from J. Jelisiejew, Open problems in deformations of Artinian algebras, Hilbert schemes and around (arXiv:2307.08777v2), in embedding dimension $n = 6$, and establishing sharp non-smoothability and non-generic-reducedness obstructions for the two remaining boundary cases.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2307.08777",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2606.22368",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
